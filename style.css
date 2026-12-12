@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  --accent: #c2412d;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--accent);
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  transition: background-color 0.6s;
+}
+
+body[data-phase="shortBreak"] { --accent: #1b7260; }
+body[data-phase="longBreak"] { --accent: #2b5797; }
+
+main {
+  display: grid;
+  justify-items: center;
+  gap: 1.1rem;
+  width: min(100%, 26rem);
+}
+
+h1 {
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.ring {
+  --progress: 0;
+  width: min(80vw, 22rem, max(46vh, 15rem));
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(#fff calc(var(--progress) * 1turn), rgb(255 255 255 / 0.25) 0);
+  container-type: inline-size;
+}
+
+.face {
+  width: calc(100% - 1.25rem);
+  aspect-ratio: 1;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  background: var(--accent);
+  transition: background-color 0.6s;
+}
+
+#phase { font-size: 1.25rem; font-weight: 600; }
+#round { opacity: 0.85; }
+
+#time {
+  font-size: 27cqw;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.dots,
+.controls,
+.presets,
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.dots span {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.dots span.done { background: #fff; }
+
+button {
+  padding: 0.6rem 1.4rem;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { background: rgb(255 255 255 / 0.15); }
+
+#toggle,
+.presets button.active {
+  background: #fff;
+  color: var(--accent);
+}
+
+#toggle {
+  min-width: 10rem;
+  font-size: 1.15rem;
+}
+
+#toggle:hover { opacity: 0.9; }
+
+.presets button {
+  padding: 0.35rem 1rem;
+  font-size: 0.9rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+}
+
+input {
+  width: 5.5rem;
+  padding: 0.45rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: rgb(255 255 255 / 0.18);
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  text-align: center;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.hint {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
