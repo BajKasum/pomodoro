@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pomodoro</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="{{ asset('style.css') }}">
 </head>
 <body data-phase="focus">
   <main>
@@ -40,7 +40,7 @@
     <p class="hint">Times in minutes. Changing them resets the timer.</p>
   </main>
 
-  <script src="timer.js"></script>
-  <script src="app.js"></script>
+    <script src="{{ asset('timer.js') }}"></script>
+    <script src="{{ asset('app.js') }}"></script>
 </body>
 </html>

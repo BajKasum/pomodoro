@@ -16,6 +16,6 @@ You can also set your own times. The app suggests one minute of break for every 
 
 ## Run it
 
-Open `index.html` in your browser. No install, no build.
+Run `php artisan serve` and open http://127.0.0.1:8000.
 
-Run the tests with `node --test`.
+Run the tests with `php artisan test`.
