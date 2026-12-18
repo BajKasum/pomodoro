@@ -40,6 +40,4 @@ function completedRounds({ phase, round }) {
   return phase === 'focus' ? round - 1 : round;
 }
 
-if (typeof module !== 'undefined') {
-  module.exports = { suggestBreaks, createTimer, start, pause, tick, completedRounds };
-}
+export { ROUNDS, suggestBreaks, durationMs, createTimer, start, pause, tick, completedRounds };

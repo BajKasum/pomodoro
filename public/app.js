@@ -1,3 +1,4 @@
+import { ROUNDS, suggestBreaks, durationMs, createTimer, start, pause, tick, completedRounds } from './timer.js';
 const LABELS = { focus: 'Focus', shortBreak: 'Short break', longBreak: 'Long break' };
 
 const form = document.querySelector('#settings');

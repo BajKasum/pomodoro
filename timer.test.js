@@ -1,6 +1,6 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { suggestBreaks, createTimer, start, pause, tick, completedRounds } = require('./timer.js');
+import test from 'node:test';
+import assert from 'node:assert';
+import { suggestBreaks, createTimer, start, pause, tick, completedRounds } from './public/timer.js';
 
 const settings = { focus: 25, shortBreak: 5, longBreak: 20 };
 const minutes = (n) => n * 60 * 1000;
