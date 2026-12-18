@@ -1,3 +1,5 @@
+<img src="public/images/logo.png" alt="Pomodoro logo" width="500">
+
 # Pomodoro
 
 I'm a student at IMS Basel and I want to study better. That's why I built Pomodoro, a small web timer to learn with the Pomodoro technique.

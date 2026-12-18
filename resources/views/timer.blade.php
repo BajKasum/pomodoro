@@ -40,7 +40,6 @@
     <p class="hint">Times in minutes. Changing them resets the timer.</p>
   </main>
 
-    <script src="{{ asset('timer.js') }}"></script>
-    <script src="{{ asset('app.js') }}"></script>
+    <script type="module" src="{{ asset('app.js') }}"></script>
 </body>
 </html>
